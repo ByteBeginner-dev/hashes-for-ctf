@@ -1,4 +1,4 @@
-# Hash Programms for CTF 🔐
+# Hash Programms for CTF 
 
 ## About
 
